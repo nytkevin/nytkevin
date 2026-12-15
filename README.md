@@ -1,4 +1,4 @@
-## Hi there 👋, I am Kevin a frontend developer based in Canada.
+## Hi there 👋, I am Kevin a Software developer based in Canada.
 
 I'm a developer who enjoys building web applications, solving problems, and turning ideas into practical solutions. I work with React, Next.js, TypeScript, Python, and FastAPI, and I'm always exploring new technologies and finding ways to improve my skills.
 
