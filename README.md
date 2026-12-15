@@ -1,5 +1,8 @@
 ## Hi there 👋, I am Kevin a frontend developer based in Canada.
-Experienced front-end developer with a passion for crafting intuitive and user-friendly web applications. With over 3+ years of experience, proficient in a variety of programming languages and development frameworks. Eager to use skills to help an innovative company build a better web.
+
+I'm a developer who enjoys building web applications, solving problems, and turning ideas into practical solutions. I work with React, Next.js, TypeScript, Python, and FastAPI, and I'm always exploring new technologies and finding ways to improve my skills.
+
+I'm passionate about learning, experimenting, and building things that make a difference.
 
 <!--
 **nytkevin/nytkevin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
